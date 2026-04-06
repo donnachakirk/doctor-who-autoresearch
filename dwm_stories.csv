@@ -1,0 +1,242 @@
+chronological_order,story,doctor_number,year
+1,An Unearthly Child,1,1963
+2,The Daleks,1,1963
+3,The Edge of Destruction,1,1964
+4,Marco Polo,1,1964
+5,The Keys of Marinus,1,1964
+6,The Aztecs,1,1964
+7,The Sensorites,1,1964
+8,The Reign of Terror,1,1964
+9,Planet of Giants,1,1964
+10,The Dalek Invasion of Earth,1,1964
+11,The Rescue,1,1965
+12,The Romans,1,1965
+13,The Web Planet,1,1965
+14,The Crusade,1,1965
+15,The Space Museum,1,1965
+16,The Chase,1,1965
+17,The Time Meddler,1,1965
+18,Galaxy 4,1,1965
+19,Mission to the Unknown,1,1965
+20,The Myth Makers,1,1965
+21,The Daleks' Master Plan,1,1965
+22,The Massacre of St Bartholomew's Eve,1,1966
+23,The Ark,1,1966
+24,The Celestial Toymaker,1,1966
+25,The Gunfighters,1,1966
+26,The Savages,1,1966
+27,The War Machines,1,1966
+28,The Smugglers,1,1966
+29,The Tenth Planet,1,1966
+30,The Power of the Daleks,2,1966
+31,The Highlanders,2,1966
+32,The Underwater Menace,2,1967
+33,The Moonbase,2,1967
+34,The Macra Terror,2,1967
+35,The Faceless Ones,2,1967
+36,The Evil of the Daleks,2,1967
+37,The Tomb of the Cybermen,2,1967
+38,The Abominable Snowmen,2,1967
+39,The Ice Warriors,2,1967
+40,The Enemy of the World,2,1967
+41,The Web of Fear,2,1968
+42,Fury from the Deep,2,1968
+43,The Wheel in Space,2,1968
+44,The Dominators,2,1968
+45,The Mind Robber,2,1968
+46,The Invasion,2,1968
+47,The Krotons,2,1968
+48,The Seeds of Death,2,1969
+49,The Space Pirates,2,1969
+50,The War Games,2,1969
+51,Spearhead From Space,3,1970
+52,Doctor Who and the Silurians,3,1970
+53,The Ambassadors of Death,3,1970
+54,Inferno,3,1970
+55,Terror of the Autons,3,1971
+56,The Mind of Evil,3,1971
+57,The Claws of Axos,3,1971
+58,Colony in Space,3,1971
+59,The Daemons,3,1971
+60,Day of the Daleks,3,1972
+61,The Curse of Peladon,3,1972
+62,The Sea Devils,3,1972
+63,The Mutants,3,1972
+64,The Time Monster,3,1972
+65,The Three Doctors,3,1972
+66,Carnival of Monsters,3,1973
+67,Frontier in Space,3,1973
+68,Planet of the Daleks,3,1973
+69,The Green Death,3,1973
+70,The Time Warrior,3,1973
+71,Invasion of the Dinosaurs,3,1974
+72,Death to the Daleks,3,1974
+73,The Monster of Peladon,3,1974
+74,Planet of the Spiders,3,1974
+75,Robot,4,1974
+76,The Ark in Space,4,1975
+77,The Sontaran Experiment,4,1975
+78,Genesis of the Daleks,4,1975
+79,Revenge of the Cybermen,4,1975
+80,Terror of the Zygons,4,1975
+81,Planet of Evil,4,1975
+82,Pyramids of Mars,4,1975
+83,The Android Invasion,4,1975
+84,The Brain of Morbius,4,1976
+85,The Seeds of Doom,4,1976
+86,The Masque of Mandragora,4,1976
+87,The Hand of Fear,4,1976
+88,The Deadly Assassin,4,1976
+89,The Face of Evil,4,1977
+90,The Robots of Death,4,1977
+91,The Talons of Weng-Chiang,4,1977
+92,Horror of Fang Rock,4,1977
+93,The Invisible Enemy,4,1977
+94,Image of the Fendahl,4,1977
+95,The Sun Makers,4,1977
+96,Underworld,4,1978
+97,The Invasion of Time,4,1978
+98,The Ribos Operation,4,1978
+99,The Pirate Planet,4,1978
+100,The Stones of Blood,4,1978
+101,The Androids of Tara,4,1978
+102,The Power of Kroll,4,1978
+103,The Armageddon Factor,4,1979
+104,Destiny of the Daleks,4,1979
+105,City of Death,4,1979
+106,The Creature from the Pit,4,1979
+107,Nightmare of Eden,4,1979
+108,The Horns of Nimon,4,1979
+109,The Leisure Hive,4,1980
+110,Meglos,4,1980
+111,Full Circle,4,1980
+112,State of Decay,4,1980
+113,Warriors' Gate,4,1981
+114,The Keeper of Traken,4,1981
+115,Logopolis,4,1981
+116,Castrovalva,5,1982
+117,Four to Doomsday,5,1982
+118,Kinda,5,1982
+119,The Visitation,5,1982
+120,Black Orchid,5,1982
+121,Earthshock,5,1982
+122,Time-Flight,5,1982
+123,Arc of Infinity,5,1983
+124,Snakedance,5,1983
+125,Mawdryn Undead,5,1983
+126,Terminus,5,1983
+127,Enlightenment,5,1983
+128,The King's Demons,5,1983
+129,The Five Doctors,5,1983
+130,Warriors of the Deep,5,1984
+131,The Awakening,5,1984
+132,Frontios,5,1984
+133,Resurrection of the Daleks,5,1984
+134,Planet of Fire,5,1984
+135,The Caves of Androzani,5,1984
+136,The Twin Dilemma,6,1984
+137,Attack of the Cybermen,6,1985
+138,Vengeance on Varos,6,1985
+139,The Mark of the Rani,6,1985
+140,The Two Doctors,6,1985
+141,Timelash,6,1985
+142,Revelation of the Daleks,6,1985
+143,The Trial of a Time Lord,6,1986
+144,Time and the Rani,7,1987
+145,Paradise Towers,7,1987
+146,Delta and the Bannermen,7,1987
+147,Dragonfire,7,1987
+148,Remembrance of the Daleks,7,1988
+149,The Happiness Patrol,7,1988
+150,Silver Nemesis,7,1988
+151,The Greatest Show in the Galaxy,7,1988
+152,Battlefield,7,1989
+153,Ghost Light,7,1989
+154,The Curse of Fenric,7,1989
+155,Survival,7,1989
+156,Doctor Who,8,1996
+157,Rose,9,2005
+158,The End of the World,9,2005
+159,The Unquiet Dead,9,2005
+160,Aliens of London/World War Three,9,2005
+161,Dalek,9,2005
+162,The Long Game,9,2005
+163,Father's Day,9,2005
+164,The Empty Child/The Doctor Dances,9,2005
+165,Boom Town,9,2005
+166,Bad Wolf/The Parting of the Ways,9,2005
+167,The Christmas Invasion,10,2005
+168,New Earth,10,2006
+169,School Reunion,10,2006
+170,Tooth and Claw,10,2006
+171,The Girl in the Fireplace,10,2006
+172,Rise of the Cybermen/The Age of Steel,10,2006
+173,The Idiot's Lantern,10,2006
+174,The Impossible Planet/The Satan Pit,10,2006
+175,Love & Monsters,10,2006
+176,Fear Her,10,2006
+177,Army of Ghosts/Doomsday,10,2006
+178,The Runaway Bride,10,2006
+179,Smith and Jones,10,2007
+180,The Shakespeare Code,10,2007
+181,Gridlock,10,2007
+182,Daleks in Manhattan/Evolution of the Daleks,10,2007
+183,The Lazarus Experiment,10,2007
+184,42,10,2007
+185,Human Nature/The Family of Blood,10,2007
+186,Blink,10,2007
+187,Utopia/The Sound of Drums/Last of the Time Lords,10,2007
+188,Voyage of the Damned,10,2007
+189,Partners in Crime,10,2008
+190,The Fires of Pompeii,10,2008
+191,Planet of the Ood,10,2008
+192,The Sontaran Strategem/The Poison Sky,10,2008
+193,The Doctor's Daughter,10,2008
+194,The Unicorn and the Wasp,10,2008
+195,Silence in the Library/Forest of the Dead,10,2008
+196,Midnight,10,2008
+197,Turn Left,10,2008
+198,The Stolen Earth/Journey's End,10,2008
+199,The Next Doctor,10,2008
+200,Planet of the Dead,10,2009
+201,The Waters of Mars,10,2009
+202,The End of Time,10,2009
+203,The Eleventh Hour,11,2010
+204,The Beast Below,11,2010
+205,Victory of the Daleks,11,2010
+206,The Time of Angels/Flesh and Stone,11,2010
+207,The Vampires of Venice,11,2010
+208,Amy's Choice,11,2010
+209,The Hungry Earth/Cold Blood,11,2010
+210,Vincent and the Doctor,11,2010
+211,The Lodger,11,2010
+212,The Pandorica Opens/The Big Bang,11,2010
+213,A Christmas Carol,11,2010
+214,The Impossible Astronaut/Day of the Moon,11,2011
+215,The Curse of the Black Spot,11,2011
+216,The Doctor's Wife,11,2011
+217,The Rebel Flesh/The Almost People,11,2011
+218,A Good Man Goes to War,11,2011
+219,Let's Kill Hitler,11,2011
+220,Night Terrors,11,2011
+221,The Girl Who Waited,11,2011
+222,The God Complex,11,2011
+223,Closing Time,11,2011
+224,The Wedding of River Song,11,2011
+225,The Doctor the Widow and the Wardrobe,11,2011
+226,Asylum of the Daleks,11,2012
+227,Dinosaurs on a Spaceship,11,2012
+228,A Town Called Mercy,11,2012
+229,The Power of Three,11,2012
+230,The Angels Take Manhattan,11,2012
+231,The Snowmen,11,2012
+232,The Bells of Saint John,11,2013
+233,The Rings of Akhaten,11,2013
+234,Cold War,11,2013
+235,Hide,11,2013
+236,Journey to the Centre of the TARDIS,11,2013
+237,The Crimson Horror,11,2013
+238,Nightmare in Silver,11,2013
+239,The Name of the Doctor,11,2013
+240,The Day of the Doctor,11,2013
+241,The Time of the Doctor,11,2013
